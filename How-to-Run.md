@@ -1,0 +1,1 @@
+[How to Run the code](https://github.com/alisajedi/BugTriaging/blob/master/How%20to%20Run.pdf)
