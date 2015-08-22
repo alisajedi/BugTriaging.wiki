@@ -1,0 +1,1 @@
+[Paper](https://github.com/alisajedi/BugTriaging/blob/master/Bug%20Triaging%20-%20ICSME-ERA.pdf)
